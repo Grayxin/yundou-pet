@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "rows": [
+    {
+      "state": "running-left",
+      "frames": [
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running-left\\frames\\running-left\\00.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running-left\\frames\\running-left\\01.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running-left\\frames\\running-left\\02.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running-left\\frames\\running-left\\03.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running-left\\frames\\running-left\\04.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running-left\\frames\\running-left\\05.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running-left\\frames\\running-left\\06.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running-left\\frames\\running-left\\07.png"
+      ],
+      "method": "components"
+    }
+  ]
+}

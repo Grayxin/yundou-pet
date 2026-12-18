@@ -1,0 +1,28 @@
+{
+  "active_pet_id": "pet_6b24b410b1b88191b988e82865e315fa",
+  "active_name": "芸豆",
+  "server_pixels_match_hover_atlas": true,
+  "updated_hover_cells": [
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "other_cells_unchanged": true
+}

@@ -1,0 +1,106 @@
+{
+  "ok": true,
+  "frames_root": "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\waiting\\frames",
+  "states": [
+    "waiting"
+  ],
+  "errors": [],
+  "warnings": [],
+  "rows": [
+    {
+      "state": "waiting",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\waiting\\frames\\waiting\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15737,
+          "bbox": [
+            35,
+            10,
+            156,
+            198
+          ],
+          "edge_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\waiting\\frames\\waiting\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15330,
+          "bbox": [
+            34,
+            23,
+            156,
+            198
+          ],
+          "edge_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\waiting\\frames\\waiting\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15874,
+          "bbox": [
+            35,
+            8,
+            156,
+            198
+          ],
+          "edge_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\waiting\\frames\\waiting\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 16254,
+          "bbox": [
+            29,
+            5,
+            162,
+            203
+          ],
+          "edge_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\waiting\\frames\\waiting\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 16249,
+          "bbox": [
+            35,
+            12,
+            156,
+            203
+          ],
+          "edge_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\waiting\\frames\\waiting\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 16210,
+          "bbox": [
+            35,
+            12,
+            156,
+            203
+          ],
+          "edge_pixels": 0
+        }
+      ]
+    }
+  ]
+}

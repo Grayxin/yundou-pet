@@ -1,0 +1,134 @@
+{
+  "ok": true,
+  "frames_root": "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running-left\\frames",
+  "states": [
+    "running-left"
+  ],
+  "errors": [],
+  "warnings": [],
+  "rows": [
+    {
+      "state": "running-left",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running-left\\frames\\running-left\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15656,
+          "bbox": [
+            8,
+            27,
+            186,
+            179
+          ],
+          "edge_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running-left\\frames\\running-left\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14826,
+          "bbox": [
+            12,
+            27,
+            181,
+            179
+          ],
+          "edge_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running-left\\frames\\running-left\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14310,
+          "bbox": [
+            14,
+            27,
+            179,
+            179
+          ],
+          "edge_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running-left\\frames\\running-left\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14327,
+          "bbox": [
+            14,
+            27,
+            179,
+            178
+          ],
+          "edge_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running-left\\frames\\running-left\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14684,
+          "bbox": [
+            10,
+            27,
+            183,
+            180
+          ],
+          "edge_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running-left\\frames\\running-left\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15135,
+          "bbox": [
+            12,
+            27,
+            181,
+            179
+          ],
+          "edge_pixels": 0
+        },
+        {
+          "index": 6,
+          "file": "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running-left\\frames\\running-left\\06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15668,
+          "bbox": [
+            7,
+            27,
+            187,
+            180
+          ],
+          "edge_pixels": 0
+        },
+        {
+          "index": 7,
+          "file": "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running-left\\frames\\running-left\\07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15197,
+          "bbox": [
+            13,
+            27,
+            180,
+            180
+          ],
+          "edge_pixels": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "rows": [
+    {
+      "state": "running",
+      "frames": [
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running\\frames\\running\\00.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running\\frames\\running\\01.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running\\frames\\running\\02.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running\\frames\\running\\03.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running\\frames\\running\\04.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\running\\frames\\running\\05.png"
+      ],
+      "method": "components"
+    }
+  ]
+}

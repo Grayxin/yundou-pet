@@ -1,0 +1,61 @@
+{
+  "ok": true,
+  "strip": "C:\\Users\\kingdee\\.codex\\pets\\yundou\\originals\\look-cardinals\\attempt-01\\exec-0131273f-89bd-4423-aab6-15e1de74bd54.png",
+  "directions": [
+    "000",
+    "090",
+    "180",
+    "270"
+  ],
+  "errors": [],
+  "anchors": [
+    {
+      "direction": "000",
+      "source_box": [
+        0,
+        0,
+        444,
+        887
+      ],
+      "used_pixels": 114886,
+      "edge_pixels": 0,
+      "output": "C:\\Users\\kingdee\\.codex\\pets\\yundou\\decoded\\look-anchors\\000.png"
+    },
+    {
+      "direction": "090",
+      "source_box": [
+        444,
+        0,
+        887,
+        887
+      ],
+      "used_pixels": 109559,
+      "edge_pixels": 4,
+      "output": "C:\\Users\\kingdee\\.codex\\pets\\yundou\\decoded\\look-anchors\\090.png"
+    },
+    {
+      "direction": "180",
+      "source_box": [
+        887,
+        0,
+        1330,
+        887
+      ],
+      "used_pixels": 107584,
+      "edge_pixels": 2,
+      "output": "C:\\Users\\kingdee\\.codex\\pets\\yundou\\decoded\\look-anchors\\180.png"
+    },
+    {
+      "direction": "270",
+      "source_box": [
+        1330,
+        0,
+        1774,
+        887
+      ],
+      "used_pixels": 108544,
+      "edge_pixels": 2,
+      "output": "C:\\Users\\kingdee\\.codex\\pets\\yundou\\decoded\\look-anchors\\270.png"
+    }
+  ]
+}

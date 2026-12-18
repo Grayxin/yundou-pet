@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "rows": [
+    {
+      "state": "idle",
+      "frames": [
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\idle\\frames\\idle\\00.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\idle\\frames\\idle\\01.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\idle\\frames\\idle\\02.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\idle\\frames\\idle\\03.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\idle\\frames\\idle\\04.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\idle\\frames\\idle\\05.png"
+      ],
+      "method": "components"
+    }
+  ]
+}

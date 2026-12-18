@@ -1,0 +1,10 @@
+{
+  "output_hint": "Generated images are saved to C:\\Users\\kingdee\\.codex\\generated_images\\01a2872b-c7f1-7b91-9e5f-123131f62a35 as C:\\Users\\kingdee\\.codex\\generated_images\\01a2872b-c7f1-7b91-9e5f-123131f62a35\\exec-86989d98-3681-4e53-a317-fcbdc310f74c.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+  "transparent_background": true,
+  "referenced_image_paths": [
+    "C:/Users/kingdee/.codex/pets/yundou/originals/waiting/attempt-02/exec-26d7da17-f827-4188-8caf-35403b0af15c.png",
+    "C:/Users/kingdee/.codex/pets/yundou/references/canonical-base.png",
+    "C:/Users/kingdee/.codex/pets/yundou/originals/running-right/attempt-01/reference-photos.jpg"
+  ],
+  "prompt": "Remove the entire brown/cream painted background, gradients, halos and any shadows from image 1. Erase these pixels to fully clear native alpha. Keep exactly the six full-body Siamese kitten cutouts in precisely the same original positions, body silhouettes and readable waiting poses of image 1. Preserve their whiskers, fine plush edges, pointed ears, blue eyes, tails, painted fur, and paws. No new art, panels, outlines, shadows, effects or reflections. Deliver the image 1 layout as a professional extraction asset with real alpha completely around and between the six isolated figures. Image 2 is the correct isolated canonical character. Image 3 is identity reference only."
+}

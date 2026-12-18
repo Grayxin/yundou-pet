@@ -1,0 +1,13 @@
+{
+  "tool": "image_gen__imagegen",
+  "transparent_background": true,
+  "referenced_image_paths": [
+    "C:/Users/kingdee/.codex/pets/yundou/references/approved-look-cardinals.png",
+    "C:/Users/kingdee/.codex/pets/yundou/references/canonical-base.png",
+    "C:/Users/kingdee/.codex/pets/yundou/references/neutral-idle.png",
+    "C:/Users/kingdee/.codex/pets/yundou/references/reference-photos-contact.png",
+    "C:/Users/kingdee/.codex/pets/yundou/qa/standard-atlas.png"
+  ],
+  "output_hint": "Generated images are saved to C:\\Users\\kingdee\\.codex\\generated_images\\01a28729-7bea-76f0-9791-15417bb752cc as C:\\Users\\kingdee\\.codex\\generated_images\\01a28729-7bea-76f0-9791-15417bb752cc\\exec-14b8b6cb-9778-45eb-bd8c-a263fe797b09.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+  "prompt": "One compact 4-column, 2-row production sheet of exactly 8 isolated sticker cutouts, 2:1 aspect ratio. Keep a clear empty transparency gutter between the two rows and around every sticker. Reference 1 (four transparent gaze anchors, up/right/down/left) is authoritative for the crouched pose, same planted sage fleece bed, front camera, proportions and head direction. Use references 2–5 for cat identity only. Preserve the real ice-blue eyes, cream fur and chocolate points. In each cutout the same Siamese stays low behind the sage bed rim and stealthily peers up, around the viewer's right side, and down. Render all eight as a unified clockwise motion, with the body and bed unchanged, exact repeated same size and level baseline per row. Eye and head aim together. Fixed viewer-coordinate order with no labels: TOP ROW left to right: [straight UP, muzzle tipped to top center], [mostly UP slightly screen-right], [equally UP and screen-right], [mostly screen-right with a little UP]; BOTTOM ROW left to right: [straight SCREEN-RIGHT with level eyes/muzzle], [mostly screen-right and slightly DOWN], [equally DOWN and screen-right], [mostly DOWN with a little screen-right, chin low against bed rim]. The last three look continuously lower so their gaze is below horizontal, while still gently turned right. Emphasize visible physical eyes looking toward the intended image edges. Never turn toward screen-left. Transparent source cutouts only, alpha 0 in all gutters and around the entire canvas. No labels, no guides, no floor, no grid, no panel, no background matte, no shadows or haze. All cat-bed pairs are complete and isolated with padding."
+}

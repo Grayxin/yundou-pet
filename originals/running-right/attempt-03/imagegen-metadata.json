@@ -1,0 +1,12 @@
+{
+  "output_hint": "Generated images are saved to C:\\Users\\kingdee\\.codex\\generated_images\\01a2872b-c7f1-7b91-9e5f-123131f62a35 as C:\\Users\\kingdee\\.codex\\generated_images\\01a2872b-c7f1-7b91-9e5f-123131f62a35\\exec-5248dee5-b96c-45d9-97fd-c290666bf170.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+  "transparent_background": true,
+  "referenced_image_paths": [
+    "C:/Users/kingdee/.codex/pets/yundou/references/canonical-base.png",
+    "C:/Users/kingdee/.codex/pets/yundou/references/reference-01.jpg",
+    "C:/Users/kingdee/.codex/pets/yundou/references/reference-02.jpg",
+    "C:/Users/kingdee/.codex/pets/yundou/references/reference-03.jpg",
+    "C:/Users/kingdee/.codex/pets/yundou/references/reference-04.jpg"
+  ],
+  "prompt": "An alpha-transparent PNG containing exactly eight individual isolated cutout sprites of one charming plush Siamese kitten, arranged with large empty gutters in a compact four-column by two-row pattern. Four cats across the top half, four cats across the bottom half, all eight fully separate and with generous transparent space on every side. Each cat faces screen right. Canonical first ref is style and form; other refs are facial identity: ice-blue eyes, cream short plush pile, charcoal cocoa muzzle, toes, curled dark tail and large ears. Eight successive poses of an adorable lively four-legged trot in reading order, varying which pair of paws is forward, planted or tucked to make a proper loop. Keep scale and relative foot line the same, tail curved compactly behind body, soft diffuse lighting confined to the cutout. NO design-board styling. Outside the individual cats is fully transparent alpha, including the middle and the gutters. No backgrounds, checkerboard, lines, clouds, lighting gradients, white matte, shadows, stage, platform, labeling, furnishings or decorations. The result is like eight single toy PNGs placed separately onto an empty alpha canvas, not a photographed group."
+}

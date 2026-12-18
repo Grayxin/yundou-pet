@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "rows": [
+    {
+      "state": "waving",
+      "frames": [
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\waving\\frames\\waving\\00.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\waving\\frames\\waving\\01.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\waving\\frames\\waving\\02.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\waving\\frames\\waving\\03.png"
+      ],
+      "method": "components"
+    }
+  ]
+}

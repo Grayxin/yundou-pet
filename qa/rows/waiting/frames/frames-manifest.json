@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "rows": [
+    {
+      "state": "waiting",
+      "frames": [
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\waiting\\frames\\waiting\\00.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\waiting\\frames\\waiting\\01.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\waiting\\frames\\waiting\\02.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\waiting\\frames\\waiting\\03.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\waiting\\frames\\waiting\\04.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\waiting\\frames\\waiting\\05.png"
+      ],
+      "method": "components"
+    }
+  ]
+}

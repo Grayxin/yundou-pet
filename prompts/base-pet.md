@@ -1,0 +1,7 @@
+Create one clean full-body reference sprite for ChatGPT pet 芸豆.
+
+Pet identity: Real male Siamese Yundou. Preserve ice blue eyes, cream body and broad pale cheeks, cocoa smoky mask with faint darker forehead ticks; large dark broad pointed ears, cocoa toes and long curved tail. Idle quietly sits low in a sage green soft nest and blinks. Active work laps at a round white fountain. Hover crouches behind the low sage nest lip and peeks over with wide blue eyes. Other motions: paw greeting, kitten hop, curious head tilt, droopy ears..
+Style: Pet-safe sprite: compact full-body mascot, readable in a 192x208 cell, clear silhouette, simple face, stable palette/materials, and crisp edges for alpha-preserving sprite extraction. Style `plush`: Soft plush toy mascot with rounded stitched forms, fuzzy fabric feel, simple sewn details, and readable toy-like proportions. User style notes: Soft sculpted matte short-pile plush, readable vintage storybook forms, tactile toy realism, cream and cool smoked cocoa, no shiny plastic..
+
+
+Place a single centered pose on a transparent background with real alpha transparency. Keep the full pet visible, compact, readable at 192x208, and easy to animate. Preserve approved reference identity cues. No scenery, text, borders, checkerboard transparency, shadows, glows, detached effects, or extra props. Keep every pixel outside the pet at alpha 0; preserve all foreground colors and genuine translucent sprite edges without a painted backdrop.

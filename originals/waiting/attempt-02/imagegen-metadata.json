@@ -1,0 +1,10 @@
+{
+  "output_hint": "Generated images are saved to C:\\Users\\kingdee\\.codex\\generated_images\\01a2872b-c7f1-7b91-9e5f-123131f62a35 as C:\\Users\\kingdee\\.codex\\generated_images\\01a2872b-c7f1-7b91-9e5f-123131f62a35\\exec-26d7da17-f827-4188-8caf-35403b0af15c.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+  "transparent_background": true,
+  "referenced_image_paths": [
+    "C:/Users/kingdee/.codex/pets/yundou/references/canonical-base.png",
+    "C:/Users/kingdee/.codex/pets/yundou/decoded/running-right.png",
+    "C:/Users/kingdee/.codex/pets/yundou/originals/running-right/attempt-01/reference-photos.jpg"
+  ],
+  "prompt": "Produce six new transparent full-body sprite cutouts of the canonical cream-and-cocoa plush Siamese in Image 1. Put the six individually isolated silhouettes in a 3 x 2 array, with wide gutters and a generous transparent perimeter. Image 2 demonstrates successful transparency treatment: fully vanish the backdrop, with the matte toy silhouettes alone; copy only that crop/alpha aesthetic and use 6 seated poses instead of 8 trots. Image 3 reinforces his face. Facing the viewer, sit square with paws touching and tail curled loosely to his right in all six poses. Pose 1 attentive, 2 lean slightly closer, 3 widen ice-blue eyes and perk dark ears expectantly, 4 cock head about 12 degrees as if asking a question, 5 release head angle, 6 return to attentive. Lock the apparent body size and foot line. Hard constraint: clean native alpha transparency fully around and between all six toys. No background, scene, lighting outside foreground, shading outside foreground, glow, halo, shadow or frame. Isolated cutout assets only."
+}

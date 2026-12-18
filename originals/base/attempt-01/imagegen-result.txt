@@ -1,0 +1,3 @@
+Generated images are saved to C:\Users\kingdee\.codex\generated_images\01a28729-7bea-76f0-9791-15417bb752cc as C:\Users\kingdee\.codex\generated_images\01a28729-7bea-76f0-9791-15417bb752cc\exec-8370b09f-dff8-4c56-afa0-e527f36b7492.png by default.
+If you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.
+The generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.

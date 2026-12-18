@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "rows": [
+    {
+      "state": "failed",
+      "frames": [
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\failed\\frames\\failed\\00.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\failed\\frames\\failed\\01.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\failed\\frames\\failed\\02.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\failed\\frames\\failed\\03.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\failed\\frames\\failed\\04.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\failed\\frames\\failed\\05.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\failed\\frames\\failed\\06.png",
+        "C:\\Users\\kingdee\\.codex\\pets\\yundou\\qa\\rows\\failed\\frames\\failed\\07.png"
+      ],
+      "method": "components"
+    }
+  ]
+}

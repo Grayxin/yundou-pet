@@ -1,0 +1,12 @@
+{
+  "output_hint": "Generated images are saved to C:\\Users\\kingdee\\.codex\\generated_images\\01a2872b-c7f1-7b91-9e5f-123131f62a35 as C:\\Users\\kingdee\\.codex\\generated_images\\01a2872b-c7f1-7b91-9e5f-123131f62a35\\exec-138b5367-7aa5-49ed-80fb-f05bb0abb53b.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+  "transparent_background": true,
+  "referenced_image_paths": [
+    "C:/Users/kingdee/.codex/pets/yundou/references/canonical-base.png",
+    "C:/Users/kingdee/.codex/pets/yundou/references/reference-01.jpg",
+    "C:/Users/kingdee/.codex/pets/yundou/references/reference-02.jpg",
+    "C:/Users/kingdee/.codex/pets/yundou/references/reference-03.jpg",
+    "C:/Users/kingdee/.codex/pets/yundou/references/reference-04.jpg"
+  ],
+  "prompt": "An alpha-transparent PNG of exactly six small complete isolated sprites of the same charming short-pile plush male Siamese kitten 芸豆. Compact three columns and two rows, three cats across top and three cats across bottom. Keep transparent gutters and generous padding around every cat including paws and entire curled tail. The first reference is the exact character identity, scale, and rendered matte plush style; other photos reinforce ice-blue eyes, forehead shading, broad ivory cheeks, dark smoke cocoa nose, pointed ears and toes. The six poses are successive moments of a pet patiently but expectantly asking for attention. He sits front-facing with paws planted together and dark tail coiled to his right, gently leans towards viewer, widens his clear blue eyes, expectant ears perk, subtly cocks head about 12 degrees, then settles to composed attentive first pose. Readable visual variation confined to head, ears, eyes and chest. Whole body the same apparent size in every frame, scale and foot line constant. Nothing but six isolated matte plush figures on transparent alpha like six individually isolated PNG cutouts on an empty canvas. No text, visible grid, stage, background, shadows, decorations, borders or props."
+}

@@ -1,0 +1,9 @@
+{
+  "tool": "image_gen__imagegen",
+  "transparent_background": true,
+  "input_images": [
+    "references/canonical-base.png",
+    "references/reference-03.jpg"
+  ],
+  "output_hint": "Generated images are saved to C:\\Users\\kingdee\\.codex\\generated_images\\01a2872b-e687-7942-a4fa-ff350a015948 as C:\\Users\\kingdee\\.codex\\generated_images\\01a2872b-e687-7942-a4fa-ff350a015948\\exec-2b7e3fe7-8807-4ff8-bcb4-f0731b3945cb.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+}

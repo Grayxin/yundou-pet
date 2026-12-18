@@ -1,0 +1,9 @@
+{
+  "output_hint": "Generated images are saved to C:\\Users\\kingdee\\.codex\\generated_images\\01a2872b-c7f1-7b91-9e5f-123131f62a35 as C:\\Users\\kingdee\\.codex\\generated_images\\01a2872b-c7f1-7b91-9e5f-123131f62a35\\exec-f8cedc31-740c-4e4f-844b-7617101c9420.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+  "transparent_background": true,
+  "referenced_image_paths": [
+    "C:/Users/kingdee/.codex/pets/yundou/references/canonical-base.png",
+    "C:/Users/kingdee/.codex/pets/yundou/originals/running-right/attempt-01/reference-photos.jpg"
+  ],
+  "prompt": "True transparent PNG sprite animation source. Exactly eight complete copies of the same plush Siamese in one horizontal filmstrip, screen-right facing, walking gaits. Native alpha isolation for each figure: completely empty large transparent gutters between figures and transparent padding all around. Suppress all backdrops, hazes, contact shadows, shadows or reflections. Make each figure compact with strongly tucked S-curve tail to leave at least 20 pixels of true transparent gap between every pair. Match the canonical reference in fur, facial cocoa points, pale blue eyes and soft realistic plush. Eight readable, uniform-size rightward trot phases with the same baseline: near front paw forward and far hind forward, both contract under body, opposite front reaches as near recedes, opposite reach contacts ground, repeat with subtle tail flick. Four anatomical paws, one tail, no border, no prop, no text. All eight are fully in frame and floating on a blank transparent canvas like crisp individually isolated cutout sticker assets (without a white trim)."
+}
